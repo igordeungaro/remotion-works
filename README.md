@@ -95,3 +95,12 @@ Be aware of that Remotion has a special license and requires obtaining a company
 ## Contributing
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn about contributing to this project.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [remotion-dev/remotion](https://github.com/remotion-dev/remotion), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: própria do projeto (ver o arquivo LICENSE) (mantida sem alterações).
+
+**Fonte original:** https://github.com/remotion-dev/remotion
